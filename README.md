@@ -1,11 +1,7 @@
-# Music Player
+# music-player
 
-Play your own local audio files in a browser music player.
+🚀 **Live Demo:** https://arnabdas789.github.io/music-player/
 
-**Developer:** Arnab Das
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/music-player/)
 
-## Run locally
-Open `index.html` in your browser.
-
-## Live Demo
-https://arnabdas789.github.io/music-player/
+music-player built with HTML, CSS and JavaScript by Arnab Das.
